@@ -2,7 +2,7 @@
 
 # Hey there, I'm Oksana! 👋
 
-### Salesforce & AI Solutions Consultant
+### Salesforce Technical Consultant
 
 I enjoy understanding how systems work, how data connects and how ideas become working solutions.
 
